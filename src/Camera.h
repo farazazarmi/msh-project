@@ -1,3 +1,13 @@
+// =====================================================
+// Student Contribution:
+// Faraz Azarmi (200201928)
+// Module: Camera + Security System
+// Responsibilities:
+// - Camera device implementation
+// - Motion detection
+// - Security workflow triggering (Observer style)
+// =====================================================
+
 #ifndef CAMERA_H
 #define CAMERA_H
 

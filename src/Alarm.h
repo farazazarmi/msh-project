@@ -1,3 +1,9 @@
+// =====================================================
+// Student Contribution:
+// Faraz Azarmi (200201928)
+// Module: Alarm (Security workflow)
+// =====================================================
+
 #ifndef ALARM_H
 #define ALARM_H
 

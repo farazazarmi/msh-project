@@ -1,3 +1,12 @@
+// =====================================================
+// Student Contribution:
+// Faraz Azarmi (200201928)
+// Module: Security Observer
+// Responsibilities:
+// - Receives camera motion events
+// - Triggers alarm, lights, and police notification
+// =====================================================
+
 #ifndef SECURITYOBSERVER_H
 #define SECURITYOBSERVER_H
 
